@@ -88,7 +88,7 @@ Tasks 10-13 using Axios (client side calls to the routes above)
 // Task 10: Get all books – using async/await with Axios
 async function getAllBooksAxios() {
 try {
-const response = await axios.get(${BASE_URL}/);
+const response = await axios.get(BASE_URL + "/");
 console.log(response.data);
 return response.data;
 } catch (error) {
@@ -98,7 +98,7 @@ console.error("Error fetching books:", error.message);
 // Task 11: Search by ISBN – using Promises with Axios
 function getBookByIsbnAxios(isbn) {
 return axios
-.get(${BASE_URL}/isbn/${isbn})
+.get(BASE_URL + "/isbn/" + isbn)
 .then((response) => {
 console.log(response.data);
 return response.data;
@@ -108,7 +108,7 @@ return response.data;
 // Task 12: Search by Author – using async/await with Axios
 async function getBooksByAuthorAxios(author) {
 try {
-const response = await axios.get(${BASE_URL}/author/${encodeURIComponent(author)});
+const response = await axios.get(BASE_URL + "/author/" + encodeURIComponent(author));
 console.log(response.data);
 return response.data;
 } catch (error) {
@@ -118,7 +118,7 @@ console.error("Error fetching books by author:", error.message);
 // Task 13: Search by Title – using async/await with Axios
 async function getBooksByTitleAxios(title) {
 try {
-const response = await axios.get(${BASE_URL}/title/${encodeURIComponent(title)});
+const response = await axios.get(BASE_URL + "/title/" + encodeURIComponent(title));
 console.log(response.data);
 return response.data;
 } catch (error) {
